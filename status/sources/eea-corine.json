@@ -87,19 +87,25 @@
           "availability": "unreachable",
           "ms": 10490,
           "reason": "fetch failed"
+        },
+        {
+          "date": "2026-11-30",
+          "availability": "unreachable",
+          "ms": 10170,
+          "reason": "fetch failed"
         }
       ],
       "summary": {
         "firstChecked": "2026-09-07",
-        "lastChecked": "2026-11-23",
+        "lastChecked": "2026-11-30",
         "current": "unreachable",
-        "checks": 12,
+        "checks": 13,
         "up": 11,
-        "uptime": 0.9167,
+        "uptime": 0.8462,
         "untested": 0,
-        "consecutiveFailures": 1,
+        "consecutiveFailures": 2,
         "lastUp": "2026-11-16",
-        "lastDown": "2026-11-23"
+        "lastDown": "2026-11-30"
       }
     }
   }

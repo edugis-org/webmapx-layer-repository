@@ -81,18 +81,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 635
+        },
+        {
+          "date": "2026-11-30",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 554
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-23",
+        "lastChecked": "2026-11-30",
         "current": "up",
-        "checks": 13,
-        "up": 13,
+        "checks": 14,
+        "up": 14,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-23"
+        "lastUp": "2026-11-30"
       }
     },
     "openrailwaymap-maxspeed": {
@@ -174,18 +180,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 463
+        },
+        {
+          "date": "2026-11-30",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 381
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-23",
+        "lastChecked": "2026-11-30",
         "current": "up",
-        "checks": 13,
-        "up": 13,
+        "checks": 14,
+        "up": 14,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-23"
+        "lastUp": "2026-11-30"
       }
     },
     "openrailwaymap-signals": {
@@ -267,18 +279,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 463
+        },
+        {
+          "date": "2026-11-30",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 400
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-23",
+        "lastChecked": "2026-11-30",
         "current": "up",
-        "checks": 13,
-        "up": 13,
+        "checks": 14,
+        "up": 14,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-23"
+        "lastUp": "2026-11-30"
       }
     },
     "openrailwaymap-electrification": {
@@ -360,18 +378,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 455
+        },
+        {
+          "date": "2026-11-30",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 392
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-23",
+        "lastChecked": "2026-11-30",
         "current": "up",
-        "checks": 13,
-        "up": 13,
+        "checks": 14,
+        "up": 14,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-23"
+        "lastUp": "2026-11-30"
       }
     }
   }

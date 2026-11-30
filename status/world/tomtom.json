@@ -94,17 +94,24 @@
           "httpStatus": 403,
           "ms": 90,
           "reason": "HTTP 403 (endpoint answered but rejected our credentials)"
+        },
+        {
+          "date": "2026-11-30",
+          "availability": "auth-required",
+          "httpStatus": 403,
+          "ms": 290,
+          "reason": "HTTP 403 (endpoint answered but rejected our credentials)"
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-23",
+        "lastChecked": "2026-11-30",
         "current": "auth-required",
-        "checks": 13,
+        "checks": 14,
         "up": 0,
         "uptime": 0,
         "untested": 0,
-        "consecutiveFailures": 13
+        "consecutiveFailures": 14
       }
     },
     "tomtom-satellite": {
@@ -199,17 +206,24 @@
           "httpStatus": 403,
           "ms": 29,
           "reason": "HTTP 403 (endpoint answered but rejected our credentials)"
+        },
+        {
+          "date": "2026-11-30",
+          "availability": "auth-required",
+          "httpStatus": 403,
+          "ms": 156,
+          "reason": "HTTP 403 (endpoint answered but rejected our credentials)"
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-23",
+        "lastChecked": "2026-11-30",
         "current": "auth-required",
-        "checks": 13,
+        "checks": 14,
         "up": 0,
         "uptime": 0,
         "untested": 0,
-        "consecutiveFailures": 13
+        "consecutiveFailures": 14
       }
     },
     "tomtom-hybrid": {
@@ -304,17 +318,24 @@
           "httpStatus": 403,
           "ms": 39,
           "reason": "HTTP 403 (endpoint answered but rejected our credentials)"
+        },
+        {
+          "date": "2026-11-30",
+          "availability": "auth-required",
+          "httpStatus": 403,
+          "ms": 151,
+          "reason": "HTTP 403 (endpoint answered but rejected our credentials)"
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-23",
+        "lastChecked": "2026-11-30",
         "current": "auth-required",
-        "checks": 13,
+        "checks": 14,
         "up": 0,
         "uptime": 0,
         "untested": 0,
-        "consecutiveFailures": 13
+        "consecutiveFailures": 14
       }
     }
   }
