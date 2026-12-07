@@ -87,18 +87,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 444
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 336
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-brt-grijs": {
@@ -186,18 +192,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 370
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 289
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-brt-pastel": {
@@ -285,18 +297,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 381
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 277
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-brt-water": {
@@ -384,18 +402,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 361
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 285
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-luchtfoto-actueel": {
@@ -483,18 +507,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 434
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 326
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-luchtfoto-2023": {
@@ -582,18 +612,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 498
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 369
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-ahn-dtm": {
@@ -681,18 +717,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 356
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 271
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-ahn-dsm": {
@@ -780,18 +822,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 362
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 272
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-2019": {
@@ -879,18 +927,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 504
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 342
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-2020": {
@@ -978,18 +1032,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 487
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 434
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-luchtfoto-nederland-pdok": {
@@ -1077,18 +1137,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 355
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 282
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-nederland-2016-pdok": {
@@ -1176,18 +1242,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 520
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 330
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-topografie-1-1000-000": {
@@ -1275,18 +1347,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 368
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 101
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-topografie-1-250-000": {
@@ -1374,18 +1452,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 352
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 275
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-topografie-1-50-000": {
@@ -1473,18 +1557,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 349
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 275
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-topografie-1-25-000": {
@@ -1572,18 +1662,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 355
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 289
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-topografie-1-10-000": {
@@ -1679,18 +1775,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 343
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 287
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 6,
-        "uptime": 0.4286,
+        "checks": 15,
+        "up": 7,
+        "uptime": 0.4667,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30",
+        "lastUp": "2026-12-07",
         "lastDown": "2026-11-02"
       }
     },
@@ -1779,18 +1881,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 333
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 267
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-fysisch-geografische-regio-s": {
@@ -1878,18 +1986,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 124
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 269
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-pdok-luchtfoto-s-2017-wmts": {
@@ -1977,18 +2091,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 509
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 372
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-top25raster": {
@@ -2076,18 +2196,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 349
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 290
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-top50raster": {
@@ -2175,18 +2301,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 384
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 279
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-top100raster": {
@@ -2274,18 +2406,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 352
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 283
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-top250raster": {
@@ -2373,18 +2511,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 342
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 264
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-top500raster": {
@@ -2472,18 +2616,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 354
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 286
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-top1000raster": {
@@ -2571,18 +2721,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 339
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 266
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "pdok-kadastralekaart": {
@@ -2670,18 +2826,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 351
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 271
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     }
   }

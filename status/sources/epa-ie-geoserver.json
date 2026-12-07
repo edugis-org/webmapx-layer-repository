@@ -95,17 +95,24 @@
           "httpStatus": 403,
           "ms": 469,
           "reason": "HTTP 403 (endpoint answered but rejected our credentials)"
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "auth-required",
+          "httpStatus": 403,
+          "ms": 123,
+          "reason": "HTTP 403 (endpoint answered but rejected our credentials)"
         }
       ],
       "summary": {
         "firstChecked": "2026-09-07",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "auth-required",
-        "checks": 13,
+        "checks": 14,
         "up": 12,
-        "uptime": 0.9231,
+        "uptime": 0.8571,
         "untested": 0,
-        "consecutiveFailures": 1,
+        "consecutiveFailures": 2,
         "lastUp": "2026-11-23"
       }
     }

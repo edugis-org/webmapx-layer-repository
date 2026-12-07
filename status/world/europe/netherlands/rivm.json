@@ -87,18 +87,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 654
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 660
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "rivm-hemelhelderheid-in-de-nacht-met-bewolking": {
@@ -186,18 +192,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 484
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 441
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "rivm-hemelhelderheid-in-de-nacht-zonder-bewolking": {
@@ -285,18 +297,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 525
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 430
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "rivm-lichtemissie-nederland-foto-van-iss-2012": {
@@ -384,18 +402,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 402
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 324
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "rivm-lichtemissie-nederland-2012": {
@@ -483,18 +507,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 450
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 356
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "rivm-luchtkwaliteitsindex-actueel": {
@@ -582,18 +612,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 512
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 514
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "rivm-fijnstof-pm10-actueel": {
@@ -681,18 +717,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 545
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 463
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "rivm-stikstofoxide-no2-actueel": {
@@ -780,18 +822,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 573
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 446
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "rivm-ozon-actueel": {
@@ -879,18 +927,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 569
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 454
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "rivm-fijnstof-2016": {
@@ -978,18 +1032,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 737
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 595
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "rivm-stikstofdepositie-2015": {
@@ -1077,18 +1137,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 425
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 375
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "rivm-stikstofdioxide-concentratie-2016": {
@@ -1176,18 +1242,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 794
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 609
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "rivm-roet-2016": {
@@ -1275,18 +1347,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 790
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 608
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 13,
-        "uptime": 0.9286,
+        "checks": 15,
+        "up": 14,
+        "uptime": 0.9333,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30",
+        "lastUp": "2026-12-07",
         "lastDown": "2026-09-05"
       }
     },
@@ -1375,18 +1453,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 517
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 485
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "rivm-zonpotentie-velden": {
@@ -1474,18 +1558,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 332
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 283
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     }
   }

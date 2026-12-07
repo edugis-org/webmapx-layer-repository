@@ -87,18 +87,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 156
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 180
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "carto-light-matter": {
@@ -186,18 +192,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 56
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 26
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "carto-light-matter-no-labels": {
@@ -285,18 +297,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 52
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 26
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "carto-dark-matter": {
@@ -384,18 +402,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 57
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 30
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     },
     "carto-dark-matter-no-labels": {
@@ -483,18 +507,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 56
+        },
+        {
+          "date": "2026-12-07",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 28
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-07",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-11-30"
+        "lastUp": "2026-12-07"
       }
     }
   }
