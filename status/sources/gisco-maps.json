@@ -102,18 +102,25 @@
           "httpStatus": 200,
           "ms": 850,
           "layersOffered": 391
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 999,
+          "layersOffered": 391
         }
       ],
       "summary": {
         "firstChecked": "2026-09-07",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     }
   }

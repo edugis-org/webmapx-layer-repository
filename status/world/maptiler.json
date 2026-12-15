@@ -93,18 +93,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 207
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 215
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "maptiler-satellite-style": {
@@ -198,18 +204,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 52
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 55
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "maptiler-outdoor-style": {
@@ -303,18 +315,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 78
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 77
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "maptiler-topo-style": {
@@ -408,18 +426,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 23
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 25
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "maptiler-streets": {
@@ -513,18 +537,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 30
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 45
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "maptiler-satellite": {
@@ -618,18 +648,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 49
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 69
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "maptiler-outdoor": {
@@ -723,18 +759,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 257
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 109
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "maptiler-topo": {
@@ -828,18 +870,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 89
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 126
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     }
   }

@@ -93,18 +93,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 182
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 191
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "esri-world-imagery": {
@@ -198,18 +204,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 92
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 98
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "esri-world-topo-map": {
@@ -303,18 +315,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 130
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 122
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "esri-light-gray-canvas": {
@@ -408,18 +426,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 103
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 136
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "esri-dark-gray-canvas": {
@@ -513,18 +537,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 123
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 130
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "esri-ocean-basemap": {
@@ -618,18 +648,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 119
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 149
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "esri-natgeo-world-map": {
@@ -723,18 +759,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 117
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 134
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "esri-world-physical-map": {
@@ -828,18 +870,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 115
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 127
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "esri-world-shaded-relief": {
@@ -933,18 +981,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 120
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 135
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "esri-world-hillshade": {
@@ -1038,18 +1092,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 126
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 112
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "esri-world-hillshade-dark": {
@@ -1143,18 +1203,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 116
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 130
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "esri-world-terrain-base": {
@@ -1248,18 +1314,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 121
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 136
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "esri-world-boundaries-places": {
@@ -1353,18 +1425,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 109
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 129
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "esri-world-transportation": {
@@ -1458,18 +1536,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 136
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 140
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     }
   }

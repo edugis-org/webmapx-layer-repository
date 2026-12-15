@@ -93,18 +93,26 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 746
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "down",
+          "httpStatus": 400,
+          "ms": 2640,
+          "reason": "HTTP 400"
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
-        "current": "up",
-        "checks": 15,
+        "lastChecked": "2026-12-15",
+        "current": "down",
+        "checks": 16,
         "up": 15,
-        "uptime": 1,
+        "uptime": 0.9375,
         "untested": 0,
-        "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "consecutiveFailures": 1,
+        "lastUp": "2026-12-07",
+        "lastDown": "2026-12-15"
       }
     },
     "cmems-salinity-global": {
@@ -198,18 +206,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 1202
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 723
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "cmems-sea-level-anomaly": {
@@ -303,18 +317,26 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 635
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "down",
+          "httpStatus": 400,
+          "ms": 531,
+          "reason": "HTTP 400"
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
-        "current": "up",
-        "checks": 15,
+        "lastChecked": "2026-12-15",
+        "current": "down",
+        "checks": 16,
         "up": 15,
-        "uptime": 1,
+        "uptime": 0.9375,
         "untested": 0,
-        "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "consecutiveFailures": 1,
+        "lastUp": "2026-12-07",
+        "lastDown": "2026-12-15"
       }
     }
   }

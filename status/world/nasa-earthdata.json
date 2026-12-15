@@ -94,19 +94,26 @@
           "httpStatus": 404,
           "ms": 462,
           "reason": "HTTP 404"
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "down",
+          "httpStatus": 404,
+          "ms": 462,
+          "reason": "HTTP 404"
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "down",
-        "checks": 15,
+        "checks": 16,
         "up": 14,
-        "uptime": 0.9333,
+        "uptime": 0.875,
         "untested": 0,
-        "consecutiveFailures": 1,
+        "consecutiveFailures": 2,
         "lastUp": "2026-11-30",
-        "lastDown": "2026-12-07"
+        "lastDown": "2026-12-15"
       }
     },
     "viirs-nighttime-lights": {
@@ -200,18 +207,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 444
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 479
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "ghrsst-sea-surface-temperature": {
@@ -307,18 +320,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 264
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 279
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 13,
-        "uptime": 0.8667,
+        "checks": 16,
+        "up": 14,
+        "uptime": 0.875,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07",
+        "lastUp": "2026-12-15",
         "lastDown": "2026-11-02"
       }
     },
@@ -414,19 +433,26 @@
           "httpStatus": 404,
           "ms": 277,
           "reason": "HTTP 404"
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "down",
+          "httpStatus": 404,
+          "ms": 372,
+          "reason": "HTTP 404"
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "down",
-        "checks": 15,
+        "checks": 16,
         "up": 14,
-        "uptime": 0.9333,
+        "uptime": 0.875,
         "untested": 0,
-        "consecutiveFailures": 1,
+        "consecutiveFailures": 2,
         "lastUp": "2026-11-30",
-        "lastDown": "2026-12-07"
+        "lastDown": "2026-12-15"
       }
     },
     "modis-aqua-chlorophyll": {
@@ -564,18 +590,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 237
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 216
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 14,
-        "uptime": 0.9333,
+        "checks": 16,
+        "up": 15,
+        "uptime": 0.9375,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07",
+        "lastUp": "2026-12-15",
         "lastDown": "2026-11-02"
       }
     },
@@ -670,18 +702,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 439
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 255
         }
       ],
       "summary": {
         "firstChecked": "2026-09-05",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 15,
-        "up": 15,
+        "checks": 16,
+        "up": 16,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "gibs-gpw-population-density-2020": {
@@ -769,18 +807,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 399
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 473
         }
       ],
       "summary": {
         "firstChecked": "2026-09-07",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "gibs-gpw-population-density-2000": {
@@ -868,18 +912,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 518
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 428
         }
       ],
       "summary": {
         "firstChecked": "2026-09-07",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "gibs-gpw-population-density-2005": {
@@ -967,18 +1017,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 477
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 430
         }
       ],
       "summary": {
         "firstChecked": "2026-09-07",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "gibs-gpw-population-density-2010": {
@@ -1066,18 +1122,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 392
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 608
         }
       ],
       "summary": {
         "firstChecked": "2026-09-07",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "gibs-gpw-population-density-2015": {
@@ -1165,18 +1227,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 529
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 419
         }
       ],
       "summary": {
         "firstChecked": "2026-09-07",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "gibs-grump-urban-extents-1995": {
@@ -1264,18 +1332,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 334
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 437
         }
       ],
       "summary": {
         "firstChecked": "2026-09-07",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "gibs-lecz-urban-rural-below-10m": {
@@ -1363,18 +1437,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 386
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 343
         }
       ],
       "summary": {
         "firstChecked": "2026-09-07",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "gibs-urban-expansion-2000-2030": {
@@ -1462,18 +1542,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 327
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 274
         }
       ],
       "summary": {
         "firstChecked": "2026-09-07",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     },
     "gibs-uhi-summer-day-2013": {
@@ -1561,18 +1647,24 @@
           "availability": "up",
           "httpStatus": 200,
           "ms": 375
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "up",
+          "httpStatus": 200,
+          "ms": 384
         }
       ],
       "summary": {
         "firstChecked": "2026-09-07",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "up",
-        "checks": 14,
-        "up": 14,
+        "checks": 15,
+        "up": 15,
         "uptime": 1,
         "untested": 0,
         "consecutiveFailures": 0,
-        "lastUp": "2026-12-07"
+        "lastUp": "2026-12-15"
       }
     }
   }

@@ -100,19 +100,26 @@
           "httpStatus": 503,
           "ms": 564,
           "reason": "HTTP 503"
+        },
+        {
+          "date": "2026-12-15",
+          "availability": "down",
+          "httpStatus": 503,
+          "ms": 664,
+          "reason": "HTTP 503"
         }
       ],
       "summary": {
         "firstChecked": "2026-09-07",
-        "lastChecked": "2026-12-07",
+        "lastChecked": "2026-12-15",
         "current": "down",
-        "checks": 14,
+        "checks": 15,
         "up": 11,
-        "uptime": 0.7857,
+        "uptime": 0.7333,
         "untested": 0,
-        "consecutiveFailures": 3,
+        "consecutiveFailures": 4,
         "lastUp": "2026-11-16",
-        "lastDown": "2026-12-07"
+        "lastDown": "2026-12-15"
       }
     }
   }
